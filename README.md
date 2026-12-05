@@ -1,3 +1,7 @@
+> **Mirror backup of [Nekomo-App/Nekomo](https://github.com/Nekomo-App/Nekomo)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 <div align="center">
 
 <img src="assets/logo.png" alt="Nekomo logo" width="160" height="160" />
@@ -295,4 +299,3 @@ Before installing, you can confirm and scan any APK or file from this repository
 - **[Malwarebytes](https://www.malwarebytes.com/mwb-download)** / **[Avast One](https://www.avast.com/free-antivirus-download)** &mdash; free on-device antivirus; scan the APK directly before installing.
 
 Official download pages: <https://nekomoapp.netlify.app> &middot; per-file SHA-256 + one-tap scan links on the [beta page](https://nekomoapp.netlify.app/beta#verify). Only install builds linked from this repository or the official site.
-
